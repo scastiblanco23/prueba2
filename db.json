@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@company.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Juan Pérez",
+      "email": "user1@company.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "María García",
+      "email": "user2@company.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "spaces": [
+    {
+      "id": 1,
+      "name": "Oficina A",
+      "type": "Oficina privada",
+      "capacity": 4,
+      "location": "Piso 1",
+      "status": "Disponible"
+    },
+    {
+      "id": 2,
+      "name": "Sala Reuniones 1",
+      "type": "Sala de reuniones",
+      "capacity": 10,
+      "location": "Piso 2",
+      "status": "Disponible"
+    },
+    {
+      "id": 3,
+      "name": "Coworking Central",
+      "type": "Coworking",
+      "capacity": 20,
+      "location": "Piso 3",
+      "status": "Disponible"
+    },
+    {
+      "id": 4,
+      "name": "Auditorio Principal",
+      "type": "Auditorio",
+      "capacity": 50,
+      "location": "Piso 1",
+      "status": "Disponible"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 2,
+      "userId": 3,
+      "userName": "María García",
+      "spaceId": 1,
+      "spaceName": "Oficina A",
+      "date": "2026-06-12",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "reason": "Trabajo en proyecto",
+      "status": "Aprobada"
+    },
+    {
+      "userId": 2,
+      "userName": "Juan Pérez",
+      "spaceId": 1,
+      "spaceName": "Oficina A",
+      "date": "2026-06-05",
+      "startTime": "17:52",
+      "endTime": "20:53",
+      "reason": "porque si",
+      "status": "Pendiente",
+      "id": 3
+    }
+  ]
+}
